@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "29.3.2"
+  version: "29.4.2"
 
 package:
   name: dragon-ml-toolbox
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/d/dragon-ml-toolbox/dragon_ml_toolbox-${{ version }}.tar.gz
-  sha256: dac2da39b9510946e8df45fc189090148fe1fa54f9b0c57281cd4a6395fd7181
+  sha256: 221cd20f585aa686287212a4634975d39f39cc41f9f28f3e54e027e5f4a70925
 
 build:
   number: 0
